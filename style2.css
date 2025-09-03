@@ -1,0 +1,45 @@
+body{
+    background-image: url(images/plain.png);
+background-size: cover;
+background-position: center;
+    background-repeat: no-repeat;
+}
+h1{
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+main {
+    padding: 20px;
+}
+
+main h2 {
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.highlight {
+    background-color: #fff3b0;
+    color: #000;
+    font-size: 1.1em;
+    font-weight: bold;
+    line-height: 1.6;
+    padding: 5px;
+}
+
+a {
+    color: #2a7fcc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+    color: gray;
+}

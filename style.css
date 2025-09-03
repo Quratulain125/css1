@@ -1,0 +1,9 @@
+.my-box{
+    border: 0px solid lightblue;
+    color:black;
+    background-color: aqua;
+    margin-top:3px;
+    border-bottom: 2px solid black;
+    height:25px;
+    width:2000px
+}
